@@ -25,7 +25,7 @@
 
 > **AI agents (Cline, Claude Code, Cursor):** follow [`llms-install.md`](llms-install.md) for step-by-step install and verification.
 
-**One-click:** use the **Install in Cursor** button above — then replace `YOUR_API_KEY` in Cursor's MCP settings with your key. Also listed on [Smithery](https://smithery.ai), [cursor.directory](https://cursor.directory/plugins/socialapis-facebook-instagram-data), [mcp.so](https://mcp.so/servers/socialapis-facebook-instagram-data) and the [official MCP Registry](https://registry.modelcontextprotocol.io) (`io.github.SocialAPIsHub/social-media-api`).
+**One-click:** use the **Install in Cursor** button above — then replace `YOUR_API_KEY` in Cursor's MCP settings with your key. Also listed on [cursor.directory](https://cursor.directory/plugins/socialapis-facebook-instagram-data), [mcp.so](https://mcp.so/servers/socialapis-facebook-instagram-data) and the [official MCP Registry](https://registry.modelcontextprotocol.io) (`io.github.SocialAPIsHub/social-media-api`).
 
 ### Option A — Hosted (remote MCP, no install)
 
@@ -412,7 +412,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 [![SocialAPIs MCP Server MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/SocialAPIsHub/mcp-server/badges/card.svg)](https://glama.ai/mcp/servers/SocialAPIsHub/mcp-server)
 
-Also on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.SocialAPIsHub/social-media-api), [Smithery](https://smithery.ai/server/oussemaf/socialapis), [LobeHub](https://lobehub.com/mcp/socialapis-mcp-server), [mcp.so](https://mcp.so/servers/socialapis-facebook-instagram-data), [mcpservers.org](https://mcpservers.org/servers/socialapishub/mcp-server), [cursor.directory](https://cursor.directory/plugins/socialapis-facebook-instagram-data) and [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers).
+Also on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.SocialAPIsHub/social-media-api), [LobeHub](https://lobehub.com/mcp/socialapis-mcp-server), [mcp.so](https://mcp.so/servers/socialapis-facebook-instagram-data), [mcpservers.org](https://mcpservers.org/servers/socialapishub/mcp-server), [cursor.directory](https://cursor.directory/plugins/socialapis-facebook-instagram-data) and [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers).
 
 ---
 
