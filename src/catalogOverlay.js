@@ -59,7 +59,7 @@ export function applyCatalog(tools, live, baseline) {
   for (const tool of out) {
     if (!tool.endpoint) continue;
     const key = endpointKey(tool.method || 'GET', tool.endpoint);
-    covered.add(key);
+    covered.add(tool.endpoint);
     const L = liveMap.get(key);
     const B = baseMap.get(key);
 
@@ -119,6 +119,8 @@ export function applyCatalog(tools, live, baseline) {
     schema.required = [...required];
   }
 
-  const unmapped = [...liveMap.keys()].filter((k) => !covered.has(k) && !k.startsWith('get /usage'));
+  // By route: the other method of a route a tool already calls (GET and POST
+  // /facebook/ads/search) is the same data, not an endpoint without a tool.
+  const unmapped = [...liveMap.keys()].filter((k) => !covered.has(k.slice(k.indexOf(' ') + 1)) && !k.startsWith('get /usage'));
   return { tools: out, changes, unmapped, matched };
 }

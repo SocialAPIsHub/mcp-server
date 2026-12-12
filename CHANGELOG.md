@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- **Ads Library search past page 150.** `facebook_ads` action=search (`facebook_ads_search`) now sends its parameters as a JSON body (`POST /facebook/ads/search`). The `end_cursor` of this search gets longer with every page; in the URL of the GET it stopped fitting after about 150 pages and the call failed with HTTP 431. Same parameters, same response, same price; no tool, action or schema changed.
+
 ## [2.2.0] - 2026-10-27
 
 ### Added

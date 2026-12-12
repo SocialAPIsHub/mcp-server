@@ -412,12 +412,14 @@ export const tools = [
         after_time: { type: 'string', description: 'Filter ads after this date (YYYY-MM-DD)' },
         before_time: { type: 'string', description: 'Filter ads before this date (YYYY-MM-DD)' },
         sort_data: { type: 'string', description: 'Sort by "impressions" or "recent"' },
-        end_cursor: { type: 'string', description: 'Pagination cursor' },
+        end_cursor: { type: 'string', description: 'Pagination cursor: end_cursor from the previous response, unchanged. It gets longer with every page.' },
       },
       required: [],
     },
+    // POST with a JSON body: the cursor of this search grows with every page
+    // and stops fitting in a URL after about 150 pages (HTTP 431 on the GET).
     endpoint: '/facebook/ads/search',
-    method: 'GET',
+    method: 'POST',
   },
   {
     name: 'facebook_ads_page_details',
