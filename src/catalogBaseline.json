@@ -136,6 +136,63 @@
       "creditsRequired": 1
     },
     {
+      "route": "/facebook/ads/search",
+      "method": "post",
+      "description": "Search ads in the Meta Ad Library with the parameters in a JSON body. Same search and same response as the GET version; use it for deep pagination, where end_cursor is too long for a URL.",
+      "queryParams": [],
+      "bodyParams": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": false,
+          "description": "Search keyword for ads"
+        },
+        {
+          "name": "ad_page_id",
+          "type": "string",
+          "required": false,
+          "description": "Facebook AD Page ID. Used only if query is not provided."
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "required": false,
+          "description": "ISO country code or ALL"
+        },
+        {
+          "name": "activeStatus",
+          "type": "string",
+          "required": false,
+          "description": "Filter by ad status: ALL, Active, or Inactive"
+        },
+        {
+          "name": "after_time",
+          "type": "string",
+          "required": false,
+          "description": "Filter ads after this date (YYYY-MM-DD)"
+        },
+        {
+          "name": "before_time",
+          "type": "string",
+          "required": false,
+          "description": "Filter ads before this date (YYYY-MM-DD)"
+        },
+        {
+          "name": "sort_data",
+          "type": "string",
+          "required": false,
+          "description": "Sort: impressions (high to low) or recent (most recent)"
+        },
+        {
+          "name": "end_cursor",
+          "type": "string",
+          "required": false,
+          "description": "Pagination cursor: data.page_info.end_cursor from the previous response, unchanged"
+        }
+      ],
+      "creditsRequired": 1
+    },
+    {
       "route": "/facebook/albums/items",
       "method": "get",
       "description": "Get the photos and videos inside a Facebook album, from a page or a group. Takes the album id returned by /facebook/pages/albums or /facebook/groups/albums.",

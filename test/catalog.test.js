@@ -124,6 +124,16 @@ test('new live routes are reported, never added as tools', () => {
   assert.deepEqual(unmapped, ['get /tiktok/profile']);
 });
 
+test('ads search goes out as POST: the cursor is in the JSON body, never the URL', () => {
+  const r = resolveCall('facebook_ads', { action: 'search', ad_page_id: '1', end_cursor: 'x'.repeat(20000) }, tools);
+  assert.equal(r.tool.method, 'POST');
+  assert.equal(r.tool.endpoint, '/facebook/ads/search');
+  assert.equal(r.args.end_cursor.length, 20000);
+  const { tools: out, unmapped } = applyCatalog(tools, live(), baseline);
+  assert.ok(!tool(out, 'facebook_ads_search').unavailable);
+  assert.deepEqual(unmapped, []);
+});
+
 test('inputs are never modified', () => {
   const before = clone(tools);
   const l = live();
